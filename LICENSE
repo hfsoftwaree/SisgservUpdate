@@ -1,0 +1,109 @@
+SISGSERV - Licença de Uso (Software Gratuito, Código-Fonte Proprietário)
+
+Copyright (c) 2026 Hederson Finco. Todos os direitos reservados.
+
+1. CONCESSÃO DE USO
+É concedida a qualquer pessoa, gratuitamente, a licença não exclusiva e
+revogável para baixar, instalar e utilizar o software SISGSERV, em
+quantas máquinas forem necessárias, inclusive para fins comerciais
+relacionados à administração de servidores de jogos, desde que respeitadas
+as condições abaixo.
+
+2. CÓDIGO-FONTE
+O código-fonte do SISGSERV é proprietário e não é disponibilizado. Esta
+licença concede apenas o direito de uso do software em sua forma
+executável, conforme distribuído nos canais oficiais do desenvolvedor.
+
+3. RESTRIÇÕES
+Sem autorização prévia e por escrito do titular, é proibido:
+  a) vender, alugar, sublicenciar ou cobrar pela distribuição do software;
+  b) modificar, adaptar ou criar obras derivadas do software;
+  c) descompilar, desmontar, realizar engenharia reversa ou tentar obter
+     o código-fonte do software, salvo nas hipóteses em que a lei permitir
+     expressamente, independentemente de disposição contratual em sentido
+     contrário;
+  d) remover ou alterar avisos de direitos autorais e de licença;
+  e) redistribuir o software por canais não oficiais ou apresentá-lo como
+     de autoria de terceiros.
+
+4. AUSÊNCIA DE GARANTIA
+O SOFTWARE É FORNECIDO "COMO ESTÁ", SEM GARANTIA DE QUALQUER NATUREZA,
+EXPRESSA OU IMPLÍCITA, INCLUINDO, SEM LIMITAÇÃO, GARANTIAS DE
+COMERCIALIZAÇÃO, ADEQUAÇÃO A UM FIM ESPECÍFICO E AUSÊNCIA DE FALHAS.
+O USO É POR CONTA E RISCO DO USUÁRIO.
+
+5. LIMITAÇÃO DE RESPONSABILIDADE
+Na máxima extensão permitida pela lei aplicável, o titular não responde
+por danos diretos ou indiretos decorrentes do uso ou da impossibilidade de
+uso do software, incluindo perda de dados, lucros cessantes, falhas
+(bugs), vazamento de dados ou incidentes de segurança. O usuário é o
+responsável pelo backup de seus dados, pela segurança de seu ambiente
+(servidor, rede e banco de dados) e pelo cumprimento da legislação de
+proteção de dados aplicável, em especial a Lei Geral de Proteção de Dados
+(Lei nº 13.709/2018). O titular poderá analisar e corrigir falhas
+notificadas, sem compromisso de prazo.
+
+6. MARCAS DE TERCEIROS
+O SISGSERV é um software independente e não possui afiliação, aprovação ou
+patrocínio de terceiros. DayZ e demais nomes e marcas citados pertencem aos
+seus respectivos titulares e são mencionados apenas para identificar a
+finalidade do software.
+
+7. RESCISÃO
+O descumprimento destes termos revoga automaticamente a licença de uso,
+devendo o usuário cessar a utilização e remover o software.
+
+---
+
+SISGSERV - License (Freeware, Proprietary Source Code)
+
+Copyright (c) 2026 Hederson Finco. All rights reserved.
+
+1. GRANT OF USE
+Permission is granted, free of charge, to any person to download, install
+and use the SISGSERV software, on as many machines as needed, including
+for commercial purposes related to the administration of game servers,
+under a non-exclusive, revocable license, subject to the conditions below.
+
+2. SOURCE CODE
+The SISGSERV source code is proprietary and is not made available. This
+license grants only the right to use the software in executable form, as
+distributed through the developer's official channels.
+
+3. RESTRICTIONS
+Without prior written permission from the copyright holder, you may not:
+  a) sell, rent, sublicense or charge for the distribution of the software;
+  b) modify, adapt or create derivative works of the software;
+  c) decompile, disassemble, reverse engineer or attempt to obtain the
+     source code of the software, except where applicable law expressly
+     permits it notwithstanding a contractual provision to the contrary;
+  d) remove or alter copyright and license notices;
+  e) redistribute the software through unofficial channels or present it
+     as the work of a third party.
+
+4. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING, WITHOUT LIMITATION, WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND ABSENCE OF DEFECTS. USE IS AT THE
+USER'S OWN RISK.
+
+5. LIMITATION OF LIABILITY
+To the maximum extent permitted by applicable law, the copyright holder
+shall not be liable for any direct or indirect damages arising from the use
+of, or inability to use, the software, including data loss, loss of
+profits, bugs, data breaches or security incidents. The user is responsible
+for backing up their data, for the security of their environment (server,
+network and database) and for complying with applicable data protection
+law, in particular the Brazilian General Data Protection Law (Law No.
+13,709/2018). The copyright holder may review and fix reported defects,
+with no commitment to any timeframe.
+
+6. THIRD-PARTY TRADEMARKS
+SISGSERV is independent software and is not affiliated with, endorsed by or
+sponsored by any third party. DayZ and other names and marks mentioned
+belong to their respective owners and are cited only to identify the
+purpose of the software.
+
+7. TERMINATION
+Failure to comply with these terms automatically revokes the license, and
+the user must cease use and remove the software.
