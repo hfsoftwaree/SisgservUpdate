@@ -6,6 +6,12 @@
   Doações, seguros com vencimento automático, contas a pagar e a receber e demonstrativos de faturamento.
 </p>
 
+> [!NOTE]
+> **Download temporariamente indisponível.**
+> O sistema foi retirado das releases para uma atualização e **estará disponível
+> novamente para download em breve**. Acompanhe as novidades pelo
+> [Discord](https://discord.gg/Sfvm9TMRur).
+
 <p align="center">
   <img src="docs/01-Principal.PNG" alt="Tela principal do SISGSERV" width="90%">
 </p>
