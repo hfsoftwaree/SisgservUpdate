@@ -26,8 +26,8 @@
 ## 🔗 Links
 
 - 💬 **Discord:** https://discord.gg/Sfvm9TMRur
-- ⬇️ **Instalador (lado servidor):** https://github.com/hfsoftwaree/SisgservUpdate/releases/download/installer/Sisgserv.exe
-- ⬇️ **Instalador (lado cliente):** https://github.com/hfsoftwaree/SisgservUpdate/releases/download/installer/Sisgserv_a.exe
+- ⬇️ **Instalador (lado servidor):** https://github.com/hfsoftwaree/SisgservUpdate/releases/download/installer/Sisgserv_Servidor.exe
+- ⬇️ **Instalador (lado cliente):** https://github.com/hfsoftwaree/SisgservUpdate/releases/download/installer/Sisgserv_Estacao.exe
 
 ---
 
