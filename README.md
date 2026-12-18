@@ -10,7 +10,7 @@
   <img src="docs/01-Principal.PNG" alt="Tela principal do SISGSERV" width="90%">
 </p>
 
-> 🟢 **Status:** ativo desde 01/2024 · 
+> 🟢 **Status:** ativo desde 2024 · 
 
 > ℹ️ **Software gratuito** para baixar, instalar e usar. O código-fonte é proprietário e
 > não está disponível publicamente. Veja a [licença de uso](LICENSE).
